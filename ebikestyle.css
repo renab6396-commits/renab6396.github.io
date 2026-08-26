@@ -1,0 +1,154 @@
+/* Core Document Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Impact', 'Arial Black', sans-serif;
+    letter-spacing: 0.5px;
+}
+body {
+    color: #fff;
+    background-color: #0b0b0b;
+    line-height: 1.5;
+}
+
+/* Premium Dark Top Header Layout */
+header {
+    background: #000;
+    border-bottom: 2px solid #1a1a1a;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+header .logo {
+    font-size: 24px;
+    font-weight: 900;
+    color: #00ffcc; /* Electric Neon Cyan accent theme */
+}
+header nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 15px;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+/* Hero Commercial Splash Image Window */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url('https://unsplash.com') no-repeat center center/cover;
+    height: 45vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+}
+.hero h1 {
+    font-size: 40px;
+    color: #fff;
+    margin-bottom: 8px;
+}
+.hero p {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 14px;
+    color: #aaa;
+    margin-bottom: 20px;
+}
+.btn {
+    background: #00ffcc;
+    color: #000;
+    padding: 12px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    text-transform: uppercase;
+}
+
+/* Store Listing Layout Grids */
+.products {
+    padding: 40px 5%;
+    background-color: #0b0b0b;
+}
+.bg-dark-secondary {
+    background-color: #121212;
+}
+.products h2 {
+    font-size: 22px;
+    text-align: center;
+    margin-bottom: 30px;
+    color: #fff;
+    border-left: 4px solid #00ffcc;
+    display: inline-block;
+    padding-left: 10px;
+}
+.grid {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.card {
+    background: #161616;
+    border: 1px solid #222;
+    padding: 15px;
+    border-radius: 6px;
+    text-align: left;
+}
+.card h3 {
+    font-size: 18px;
+    margin: 10px 0 3px 0;
+    color: #fff;
+}
+.card p {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 13px;
+    color: #888;
+}
+
+/* Image Formatting Properties */
+.prod-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 4px;
+    background-color: #222;
+}
+.price {
+    font-size: 22px;
+    font-weight: bold;
+    color: #00ffcc !important;
+    margin: 8px 0 !important;
+}
+
+/* Instant Messenger Buy Button Element */
+.buy-btn {
+    display: block;
+    background: #25D366;
+    color: white;
+    text-align: center;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 14px;
+    text-transform: uppercase;
+    margin-top: 10px;
+}
+
+/* Universal Page Footer */
+footer {
+    background: #000;
+    border-top: 1px solid #1a1a1a;
+    text-align: center;
+    padding: 35px 5%;
+    font-size: 12px;
+    color: #555;
+}
+footer p {
+    font-family: 'Segoe UI', sans-serif;
+    margin-bottom: 6px;
+}
