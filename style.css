@@ -1,0 +1,115 @@
+/* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+    color: #333;
+    line-height: 1.6;
+    background-color: #fcfcfc;
+}
+
+/* Navigation Header */
+header {
+    background: #111;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+}
+header .logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #00ffcc;
+}
+header nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 15px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Hero Main Section */
+.hero {
+    background: #222;
+    height: 40vh;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+}
+.hero h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+.hero p {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+.btn {
+    background: #00ffcc;
+    color: #111;
+    padding: 10px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+/* Shop Products Grid */
+.products {
+    padding: 30px 5%;
+    text-align: center;
+}
+.bg-light {
+    background-color: #f4f4f4;
+}
+.products h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+.grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+.price {
+    font-size: 20px;
+    font-weight: bold;
+    color: #111;
+    margin: 10px 0;
+}
+
+/* WhatsApp Order Button */
+.buy-btn {
+    display: block;
+    background: #25D366;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* Business Footer */
+footer {
+    background: #111;
+    color: #aaa;
+    text-align: center;
+    padding: 30px 5%;
+    font-size: 13px;
+}
